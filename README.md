@@ -46,6 +46,8 @@ approval boundaries; planning coordinates work; research validates external clai
 engineering implements and tests; and routine delivery handles reversible handoff.
 See [the architecture reference](docs/architecture.md).
 
+For a reviewer-facing inventory of the stack, planning flow, and evidence boundary, see the [technical map](docs/TECHNICAL_MAP_20261203.md).
+
 ## Portable Boundary
 
 Portable material is generic policy, documented workflow, synthetic tests, and a
